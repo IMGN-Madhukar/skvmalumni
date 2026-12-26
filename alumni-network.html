@@ -110,6 +110,16 @@
       border-radius: 10px; padding: 16px 18px;
       display: flex; align-items: baseline;
       justify-content: space-between; gap: 12px;
+      cursor: pointer;
+      transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
+      font: inherit; color: inherit; text-align: left; width: 100%;
+    }
+    .country-card:hover,
+    .country-card:focus-visible {
+      transform: translateY(-2px);
+      border-color: var(--gold);
+      box-shadow: 0 6px 16px rgba(23,40,131,0.12);
+      outline: none;
     }
     .country-card__name { font-weight: 600; color: var(--blue-dark); }
     .country-card__count {

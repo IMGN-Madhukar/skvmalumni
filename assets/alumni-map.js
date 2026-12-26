@@ -224,10 +224,13 @@
   const totalAlumni = ALUMNI.reduce((s, r) => s + r[4].length, 0);
   const cityCount = ALUMNI.length;
   const countries = {};
+  const countryLatLngs = {};
   ALUMNI.forEach(function (row) {
     const country = row[1];
+    const lat = row[2], lng = row[3];
     const members = row[4];
     countries[country] = (countries[country] || 0) + members.length;
+    (countryLatLngs[country] = countryLatLngs[country] || []).push([lat, lng]);
   });
   const countryCount = Object.keys(countries).length;
 
@@ -241,17 +244,6 @@
   statsHost.appendChild(stat(totalAlumni, 'Alumni Registered'));
   statsHost.appendChild(stat(cityCount, 'Cities'));
   statsHost.appendChild(stat(countryCount, 'Countries'));
-
-  // ── Country grid ──────────────────────────────────────────────
-  const grid = document.getElementById('countryGrid');
-  Object.keys(countries)
-    .sort(function (a, b) { return countries[b] - countries[a]; })
-    .forEach(function (name) {
-      const card = el('div', 'country-card');
-      card.appendChild(el('span', 'country-card__name', name));
-      card.appendChild(el('span', 'country-card__count', String(countries[name])));
-      grid.appendChild(card);
-    });
 
   // ── Map ───────────────────────────────────────────────────────
   const map = L.map('alumni-map', {
@@ -300,11 +292,37 @@
   });
 
   // Fit map to include every alumni city, with a little breathing room.
-  if (allLatLngs.length) {
-    map.fitBounds(L.latLngBounds(allLatLngs), { padding: [30, 30] });
+  const worldBounds = allLatLngs.length ? L.latLngBounds(allLatLngs) : null;
+  if (worldBounds) {
+    map.fitBounds(worldBounds, { padding: [30, 30] });
   } else {
     map.setView([22, 60], 3);
   }
+
+  // ── Country grid ──────────────────────────────────────────────
+  // Each card zooms the map to the bounds of that country's cities on click.
+  const grid = document.getElementById('countryGrid');
+  const mapEl = document.getElementById('alumni-map');
+  Object.keys(countries)
+    .sort(function (a, b) { return countries[b] - countries[a]; })
+    .forEach(function (name) {
+      const card = el('button', 'country-card');
+      card.type = 'button';
+      card.setAttribute('aria-label', 'Zoom map to ' + name);
+      card.appendChild(el('span', 'country-card__name', name));
+      card.appendChild(el('span', 'country-card__count', String(countries[name])));
+      card.addEventListener('click', function () {
+        const pts = countryLatLngs[name] || [];
+        if (!pts.length) return;
+        if (pts.length === 1) {
+          map.flyTo(pts[0], 6, { duration: 0.8 });
+        } else {
+          map.flyToBounds(L.latLngBounds(pts), { padding: [40, 40], maxZoom: 6, duration: 0.8 });
+        }
+        if (mapEl) mapEl.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      });
+      grid.appendChild(card);
+    });
 
   // Legend (static markup, no user data)
   const legend = L.control({ position: 'bottomright' });
