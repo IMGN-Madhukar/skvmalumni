@@ -121,6 +121,19 @@
       box-shadow: 0 6px 16px rgba(23,40,131,0.12);
       outline: none;
     }
+    .country-card.is-active {
+      border-color: var(--blue-dark);
+      background: #f6f3e7;
+      box-shadow: 0 4px 12px rgba(23,40,131,0.15);
+    }
+    .country-card--all {
+      background: var(--blue-dark);
+      border-color: var(--blue-dark);
+    }
+    .country-card--all .country-card__name { color: var(--gold); letter-spacing: 1.5px; }
+    .country-card--all .country-card__count { color: #fff; font-size: 14px; font-weight: 500; letter-spacing: 1px; text-transform: uppercase; }
+    .country-card--all:hover,
+    .country-card--all:focus-visible { background: #1f358f; border-color: var(--gold); }
     .country-card__name { font-weight: 600; color: var(--blue-dark); }
     .country-card__count {
       font-family: var(--nav-font); font-weight: 800;

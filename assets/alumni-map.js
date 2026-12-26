@@ -301,8 +301,27 @@
 
   // ── Country grid ──────────────────────────────────────────────
   // Each card zooms the map to the bounds of that country's cities on click.
+  // An "All" card appears whenever a country is selected and resets to world view.
   const grid = document.getElementById('countryGrid');
   const mapEl = document.getElementById('alumni-map');
+  const countryCards = [];
+
+  const allCard = el('button', 'country-card country-card--all');
+  allCard.type = 'button';
+  allCard.hidden = true;
+  allCard.setAttribute('aria-label', 'Reset map to show all countries');
+  allCard.appendChild(el('span', 'country-card__name', 'All'));
+  allCard.appendChild(el('span', 'country-card__count', 'Reset'));
+  allCard.addEventListener('click', function () {
+    if (worldBounds) {
+      map.flyToBounds(worldBounds, { padding: [30, 30], duration: 0.8 });
+    }
+    countryCards.forEach(function (c) { c.classList.remove('is-active'); });
+    allCard.hidden = true;
+    if (mapEl) mapEl.scrollIntoView({ behavior: 'smooth', block: 'center' });
+  });
+  grid.appendChild(allCard);
+
   Object.keys(countries)
     .sort(function (a, b) { return countries[b] - countries[a]; })
     .forEach(function (name) {
@@ -319,8 +338,12 @@
         } else {
           map.flyToBounds(L.latLngBounds(pts), { padding: [40, 40], maxZoom: 6, duration: 0.8 });
         }
+        countryCards.forEach(function (c) { c.classList.remove('is-active'); });
+        card.classList.add('is-active');
+        allCard.hidden = false;
         if (mapEl) mapEl.scrollIntoView({ behavior: 'smooth', block: 'center' });
       });
+      countryCards.push(card);
       grid.appendChild(card);
     });
 
