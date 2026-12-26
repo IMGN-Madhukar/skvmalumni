@@ -9,16 +9,18 @@
     ]],
     ["Bengaluru", "India", 12.9716, 77.5946, [
       "Anusha Sidharth (2000)", "Bhargav Bhamidipati (1997)", "Dev B J C (2007)",
-      "K. Veena Soujanya (1998)", "Kedarsethi Akshay Kumar (2020)",
+      "Dheeraj Bharadwaj Manda (2000)", "K. Veena Soujanya (1998)",
+      "Kedarsethi Akshay Kumar (2020)", "Lanka Ashish Satya Kumar (2012)",
       "Omkar Manas Baratam (2006)", "Pavan Palepu (2008)", "Poosarla Ravi Teja (2007)",
       "Rama Sastry (1988)", "Ramjee Ganti (1997)", "Ravikanth M P (1994)",
-      "Sasikiran Boddapati (1998)", "Shastry Anipindi (1995)", "Sridhar Kasukhela (1985)",
-      "Sriharsha Paidighantam (2008)", "Supriya Kotini (1999)",
-      "Varaha Vinaya Priyanka Geddam (2016)",
+      "Sasikiran Boddapati (1998)", "Shastry Anipindi (1995)",
+      "Sridhar Kasukhela (1985)", "Sriharsha Paidighantam (2008)",
+      "Supriya Kotini (1999)", "Varaha Vinaya Priyanka Geddam (2016)",
       "Vemparala Sri Kameswari Sai Susmita (2022)", "Vighneswari Kunapuli (2001)"
     ]],
     ["Chennai", "India", 13.0827, 80.2707, [
-      "Aswini Nadiminti (2006)", "P. Kamal Kumar (2001)", "Ravi Babu Pyla (1998)"
+      "Aswini Nadiminti (2006)", "Hari Shankar D. (1989)", "P. Kamal Kumar (2001)",
+      "Ravi Babu Pyla (1998)"
     ]],
     ["Delhi", "India", 28.6139, 77.2090, [
       "Sangram Kumar Naik (1989)"
@@ -26,21 +28,20 @@
     ["Eluru", "India", 16.7107, 81.0952, [
       "Rasagna Toleti (2022)"
     ]],
-    ["Guwahati", "India", 26.1445, 91.7362, [
-      "Rajeev Kumar Patwari (1988)"
-    ]],
     ["Hyderabad", "India", 17.3850, 78.4867, [
-      "Aditi Ashok (2007)", "Chandra Y (1998)", "Chengalvala Naga Prasad (1992)",
+      "Aditi Ashok (2007)", "Anuradha Lanka (1985)", "Balivada Ashrith (2019)",
+      "Chandra Y (1998)", "Chengalvala Naga Prasad (1992)", "Dedeepya Ravva (2017)",
       "Devireddy Madhuri (2019)", "Dr. K. V. Ratnamala (2000)",
-      "Gandham Lalita Bhanu Prakash (1995)", "Gayatri Ivaturi (2005)",
+      "Gandham Lalita Bhanu Prakash (1995)", "Ganta Saikumar", "Gayatri Ivaturi (2005)",
       "K. Purna Chandra Rama Naidu (2015)", "Katari Anu Deepika (2015)",
       "Kishore Devarakonda (1999)", "Kothalanka Shivadeep Sai (2017)",
       "Naimisha Giri (2013)", "Pavan Kumar Jallu (1989)", "Pediredla Maheshwari (2020)",
       "Poojitha Vetcha (2002)", "Pusapati Jagannadha Varma (2010)",
       "Ravi Sarma Somayajula (1988)", "Samyuktha Arikarevula (2014)",
       "Sanjay GVR (2002)", "Shyam Sundar (2019)", "Somayajula Venkata Jogarao (1989)",
-      "Sony Adapa (2002)", "Sridevi Mattaparthi (2006)", "Srikant Kalaga (2002)",
-      "Vamsi Pemmaraju (2015)"
+      "Sony Adapa (2002)", "Soumya Ranjan Jena (2010)", "Sridevi Mattaparthi (2006)",
+      "Srikant Kalaga (2002)", "Vakkalanka Venkata Ramakrishna (1989)",
+      "Vamsi Pemmaraju (2015)", "Yogitha Arekatla (2017)"
     ]],
     ["Jodhpur", "India", 26.2389, 73.0243, [
       "Ananth Patnaik (2015)"
@@ -52,7 +53,7 @@
       "A V S Chakravarti (1985)"
     ]],
     ["Mumbai", "India", 19.0760, 72.8777, [
-      "Sai Vikas Dommeti (2020)"
+      "Mahesh Prasad (2013)", "Sai Vikas Dommeti (2020)"
     ]],
     ["Mysore", "India", 12.2958, 76.6394, [
       "Nagisetti Harshitha Naidu (2024)"
@@ -65,6 +66,9 @@
     ]],
     ["Pune", "India", 18.5204, 73.8567, [
       "Pushkar Adari (2019)", "Sai Santhosh Pentakota (2016)"
+    ]],
+    ["Rajahmundry", "India", 17.0005, 81.8040, [
+      "Rajeev Kumar Patwari (1988)"
     ]],
     ["Ranchi", "India", 23.3441, 85.3096, [
       "Himaja Moritala (2010)"
@@ -86,26 +90,30 @@
       "B V S R Sai Ganesh (2016)", "Bodasingi Vaishnavi (2021)",
       "Boddepalli Harish (2007)", "Ch. Harsha Ravi Teja (2003)",
       "Chekuri Radha Devi (1990)", "D A V Suresh (2008)", "D S N Sharan (2006)",
-      "D. Uma Neelaveni (1994)", "Dadi Tushar (2022)", "G V R Sandeep (2000)",
+      "D. Uma Neelaveni (1994)", "Dadi Tushar (2022)", "Dr. Boddapati Prasanth (2001)",
+      "G V R Sandeep (2000)", "Ganesh (2016)",
       "Govindavajhala Sriram Arun Kumar (1992)", "Gudla Loka Poojitha (2024)",
-      "K. Durga Aparna (2001)", "K. Likith (2022)", "K. Uditha Hasini (2022)",
-      "Katakam Madhuri (2021)", "Kesireddy Javali Srisatyasahithi (2020)",
-      "Kunthsam Venkata Santoshi Hemalatha (1999)", "Lalita Pappu (1988)",
-      "M.N.S. Siddhartha (2015)", "Madhavi N. (2017)", "Madhukar Mudunuru (1998)",
-      "Manchikanti Abhiram (2025)", "Manoj Venkat Seelam (2007)",
+      "I. Syamala (2019)", "K. Durga Aparna (2001)", "K. Likith (2022)",
+      "K. Uditha Hasini (2022)", "Kalahastri Harish (2023)", "Katakam Madhuri (2021)",
+      "Kesireddy Javali Srisatyasahithi (2020)", "Kolli Eswar Sai Gopal (2017)",
+      "Koribilli Karthik (2017)", "Kunthsam Venkata Santoshi Hemalatha (1999)",
+      "Lalita Pappu (1988)", "M.N.S. Siddhartha (2015)", "Madhavi N. (2017)",
+      "Madhukar Mudunuru (1998)", "Manchikanti Abhiram (2025)",
+      "Manoj Venkat Seelam (2007)", "Monika Gompa (2012)",
       "Nakka Sridevi Chandrakala (2014)", "Nedunuri Aravinda (1990)",
       "Nitya Ramanan (1998)", "Nouduri Venkata Abhishek (2011)",
-      "Odugu Sarat Chandra (2022)", "P. Geya Sree (2022)", "P. Siri Varshini (2020)",
-      "P. Venkateswara Rao (2005)", "Pattapu Navyanjali (2015)",
-      "Phani Kumar Somayajula (1999)", "Pindiprolu Venkata Phani Raju (1989)",
-      "Pola Sri Krishna Chaitanya (2023)", "Pulakhandam Sowndarya (2023)",
-      "Pulavarthi Sri Varshini (2019)", "Sagi Rajani (1990)",
-      "Sneha Korada (2021)", "Soumya Ranjan Jena (2010)", "T. N. Chaitanya (2000)",
-      "Tangudu Akhilesh (2023)", "Taruni Surisetti (2022)",
+      "Odugu Sarat Chandra (2022)", "P. Geya Sree (2022)", "P. K. Pranav (2020)",
+      "P. Siri Varshini (2020)", "P. Venkateswara Rao (2005)",
+      "Pattapu Navyanjali (2015)", "Phani Kumar Somayajula (1999)",
+      "Pindiprolu Venkata Phani Raju (1989)", "Pola Sri Krishna Chaitanya (2023)",
+      "Pulakhandam Sowndarya (2023)", "Pulavarthi Sri Varshini (2019)",
+      "Rajkumar Ch. (2013)", "Sagi Rajani (1990)", "Shashank Shekhar Mattur (2006)",
+      "Sneha Korada (2021)", "Sneha Krishnasri Toleti (2017)",
+      "Sowmya Ganisetty (2017)", "Subrhmanya Srinivas Kodukula (1989)",
+      "T. N. Chaitanya (2000)", "Tangudu Akhilesh (2023)", "Taruni Surisetti (2022)",
       "V. Bharathi Kanti Lakshmi", "V. Siva Santosh Karthik (2025)",
-      "Vennela Boddeti (2017)", "Venugopal K. (2007)",
-      "Waltair Srikara Likhith (2018)", "Y. Madhavi Latha (1999)",
-      "Yernena Uma Maheswari (2018)"
+      "Vennela Boddeti (2017)", "Venugopal K. (2007)", "Waltair Srikara Likhith (2018)",
+      "Y. Madhavi Latha (1999)", "Yernena Uma Maheswari (2018)"
     ]],
 
     // USA
@@ -118,6 +126,9 @@
     ["Baltimore, MD", "USA", 39.2904, -76.6122, [
       "Sridhara Yaddanapudi (1999)"
     ]],
+    ["Chantilly, VA", "USA", 38.8943, -77.4311, [
+      "Srikant Rachakonda (1989)"
+    ]],
     ["Chicago, IL", "USA", 41.8781, -87.6298, [
       "Krishna Chaitanya Rachapudi (2007)"
     ]],
@@ -125,19 +136,27 @@
       "Sameera Jaldu (1999)"
     ]],
     ["Dallas, TX", "USA", 32.7767, -96.7970, [
-      "Manjula Saladi (2003)", "Ravi Shankar (2001)", "V. K. Prasanthi Sistla (2005)"
+      "Karthik Kota (2005)", "Manjula Saladi (2003)", "Ravi Shankar (2001)",
+      "V. K. Prasanthi Sistla (2005)", "Viswakanth Mula (2001)"
     ]],
     ["Downingtown, PA", "USA", 40.0068, -75.7032, [
       "Sowmya Kurella (2002)"
     ]],
+    ["Elkridge, MD", "USA", 39.2126, -76.7136, [
+      "Aruna V. Matukumalli (1989)"
+    ]],
     ["Ellicott City, MD", "USA", 39.2673, -76.7983, [
       "Chandra Puranam (1987)"
+    ]],
+    ["Irvine, CA", "USA", 33.6846, -117.8265, [
+      "Sudhakar Pamarti (1989)"
     ]],
     ["Jacksonville, FL", "USA", 30.3322, -81.6557, [
       "Venkata Padma P. Kolapalli (2003)"
     ]],
     ["Los Angeles, CA", "USA", 34.0522, -118.2437, [
-      "Murali Siruvuru (1991)"
+      "Murali Siruvuru (1991)", "Ramakrishna Devulapalli (1992)",
+      "Sushmitha Dandu (2011)"
     ]],
     ["Seattle, WA", "USA", 47.6062, -122.3321, [
       "Divya Kiron (2001)", "Satvik Vishnubhatta (2008)"
@@ -155,6 +174,9 @@
     ]],
     ["London", "United Kingdom", 51.5072, -0.1276, [
       "Aravind Sriram (1998)"
+    ]],
+    ["Milton Keynes", "United Kingdom", 52.0406, -0.7594, [
+      "Anuradha Botu (1996)"
     ]],
 
     // Netherlands
@@ -178,6 +200,16 @@
     // Japan
     ["Tokyo", "Japan", 35.6762, 139.6503, [
       "Malladi V. S. K. Chintamani Sai Sisir Chandrachud (2018)"
+    ]],
+
+    // Qatar
+    ["Doha", "Qatar", 25.2854, 51.5310, [
+      "Srinivas Sri Kakarlapudi (1995)"
+    ]],
+
+    // Maldives
+    ["Malé", "Maldives", 4.1755, 73.5093, [
+      "Jagannadha Aditya Mudunuru (2001)"
     ]]
   ];
 
